@@ -60,3 +60,11 @@ input:focus {
   text-decoration: line-through;
   color: gray;
 }
+
+@media screen and (max-width: 468px) {
+  #addBtn {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+  }
+}
